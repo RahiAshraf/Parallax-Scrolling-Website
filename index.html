@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+    
+    <title>Techfest | Parallax Scrolling Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    
+
+        <div class="page-floating-icons">
+                <div class="page-icon picon-1">🚀</div>
+                <div class="page-icon picon-2">🤖</div>
+                <div class="page-icon picon-3">🧠</div>
+                <div class="page-icon picon-4">⚡</div>
+                <div class="page-icon picon-6">💻</div>
+                <div class="page-icon picon-7">🔬</div>
+                <div class="page-icon picon-8">✨</div>
+                <div class="page-icon picon-9">🌐</div>
+                <div class="page-icon picon-10">⚙️</div>
+                <div class="page-icon picon-11">🧬</div>
+                <div class="page-icon picon-12">📡</div>
+                <div class="page-icon picon-13">🧪</div>
+                <div class="page-icon picon-14">🛸</div>
+                <div class="page-icon picon-15">🔭</div>
+                <div class="page-icon picon-16">💡</div>
+                <div class="page-icon picon-18">🔋</div>
+                <div class="page-icon picon-19">🖥️</div>
+                <div class="page-icon picon-20">🏆</div>
+                <div class="page-icon picon-21">📊</div>
+                <div class="page-icon picon-22">🧲</div>
+                <div class="page-icon picon-23">🪐</div>
+                <div class="page-icon picon-24">🧰</div>
+                <div class="page-icon picon-25">🌍</div>
+        </div>
+    
+    <!-- Animated Background -->
+    <div class="background-container">
+        <div class="gradient-blob blob-1"></div>
+        <div class="gradient-blob blob-2"></div>
+        <div class="gradient-blob blob-3"></div>
+        
+        <div class="mesh-wrapper">
+            <div class="mesh-back"></div>
+            <div class="animated-mesh"></div>
+            <div class="mesh-front"></div>
+        </div>
+
+        <canvas id="particle-canvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+           <div class="logo">
+            <img src="https://ca.techfest.org/static/media/tflogosmall.2c967427f26b154bf3bd38b7eebbab2a.svg" alt="Techfest IIT Bombay Logo" class="logo-img">
+
+            <div class="logo-text-group">
+                <span class="logo-text">TECHFEST</span>
+                <span class="logo-accent">IIT Bombay</span>
+            </div>
+        </div>
+
+           <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#space">Space</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#journey">Journey</a></li>
+                    <li><a href="#workshops">Workshops</a></li>
+                    <li><a href="#impact">Impact</a></li>
+            </ul>
+           
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="parallax-hero" id="hero">
+    <div class="layer layer-back" data-speed="0.15"></div>
+    <div class="layer layer-mid" data-speed="0.28"></div>
+    <div class="layer layer-front" data-speed="0.45"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="title-line">Techfest</span>
+        <span class="title-line highlight">Parallax Universe</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Scroll through innovation, robotics, AI, and space technology.
+      </p>
+
+      <p class="hero-description">
+        A smooth interactive journey inspired by Techfest IIT Bombay’s futuristic visual identity.
+      </p>
+
+      <a href="#innovation" class="cta-button">
+        <span>Start Exploring</span>
+        <span class="button-icon">→</span>
+      </a>
+    </div>
+    
+
+        <div class="hero-illustration">
+            <div class="glowing-orb orb-1"></div>
+            <div class="glowing-orb orb-2"></div>
+            
+            <div class="glowing-orb orb-3"></div>
+            <div class="glowing-orb orb-4"></div>
+            <div class="tech-icon tech-1">◆</div>
+            
+            <div class="tech-icon tech-2">●</div>
+            <div class="tech-icon tech-3">▲</div>
+        </div>
+    </section>
+
+
+<!-- About Section -->
+   <section id="about" class="about about-premium">
+  <div class="container">
+    <div class="about-premium-grid">
+
+      <div class="about-visual">
+        <div class="about-glow"></div>
+
+        <img src="assets/boy2_transparent.png" alt="Techfest ambassador illustration" class="about-character">
+
+        <div class="mini-orbit orbit-a">AI</div>
+        <div class="mini-orbit orbit-b">ROBO</div>
+        <div class="mini-orbit orbit-c">WEB</div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-kicker">ABOUT TECHFEST</span>
+
+        <h2 class="section-title">
+          Where scale meets <span class="gradient-text">innovation.</span>
+        </h2>
+
+        <p class="section-text">
+          Techfest is the Annual Science and Technology Festival of IIT Bombay, bringing together innovators, creators, engineers, and future leaders through competitions, workshops, summits, exhibitions, and national-level technology experiences.
+        </p>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <strong>30th</strong>
+            <span>Edition</span>
+          </div>
+          <div class="about-stat">
+            <strong>1.8L+</strong>
+            <span>Footfall</span>
+          </div>
+          <div class="about-stat">
+            <strong>300+</strong>
+            <span>Events</span>
+          </div>
+        </div>
+
+        <div class="about-features">
+          <span>Robotics</span>
+          <span>AI</span>
+          <span>Coding</span>
+          <span>Workshops</span>
+          <span>Summits</span>
+          <span>Robowars</span>
+          <span>Technoholix</span>
+          <span>Startup Showcase</span>
+        </div>
+
+        <a href="#domains" class="cta-button about-btn">
+          <span>Explore Techfest</span>
+          <span class="button-icon">→</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Space Section -->
+    <section class="journey-section space" id="space">
+    <div class="parallax-object object-7" data-speed="0.2">🛰️</div>
+    <div class="parallax-object object-8" data-speed="0.5">🌌</div>
+
+    <div class="container split-section">
+      <div>
+        <h2 class="section-title">Space Tech Portal</h2>
+        <p class="section-text">
+          From satellites to exploration systems, space technology pushes engineering
+          beyond ordinary limits.
+        </p>
+      </div>
+
+      <div class="portal">
+        <div class="portal-ring ring-1"></div>
+        <div class="portal-ring ring-2"></div>
+        <div class="portal-ring ring-3"></div>
+        <div class="portal-center">TF</div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Techfest Experience Section -->
+
+<section id="experience" class="experience-section">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-tag">TECHFEST EXPERIENCE</span>
+      <h2 class="section-title">More Than a Festival. A Living Tech Universe.</h2>
+      <p class="section-subtitle" style="text-align: center; max-width: 700px; margin: 0 auto;">
+        From competitions to exhibitions, Techfest brings together learning, building, competing, and celebrating innovation.
+      </p>
+    </div>
+
+    <div class="experience-map">
+        <div class="experience-orbit"></div>
+      <div class="experience-core">
+        <span>TF</span>
+        <small>IIT Bombay</small>
+      </div>
+
+    <div class="orbit-container">
+
+      <div class="experience-node node-1">
+        <i class="fa-solid fa-robot"></i>
+        <h3>Robowars</h3>
+        <p>Machines battle with engineering, strategy, and precision.</p>
+      </div>
+
+      <div class="experience-node node-2">
+        <i class="fa-solid fa-trophy"></i>
+        <h3>Competitions</h3>
+        <p>National-level challenges for builders and problem solvers.</p>
+      </div>
+
+      <div class="experience-node node-3">
+        <i class="fa-solid fa-microchip"></i>
+        <h3>Tech Expo</h3>
+        <p>Future technologies displayed through live innovation zones.</p>
+      </div>
+
+      <div class="experience-node node-4">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>Hackathons</h3>
+        <p>Ideas transformed into working solutions under pressure.</p>
+      </div>
+
+      <div class="experience-node node-5">
+        <i class="fa-solid fa-chalkboard-user"></i>
+        <h3>Workshops</h3>
+        <p>Hands-on learning from experts and industry professionals.</p>
+      </div>
+
+      <div class="experience-node node-6">
+        <i class="fa-solid fa-rocket"></i>
+        <h3>Startup Expo</h3>
+        <p>Where bold ideas meet mentors, investors, and builders.</p>
+      </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+   <!-- Journey Timeline -->
+<section id="journey" class="journey">
+  <div class="container">
+    <h2 class="section-title">Innovation Journey</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Imagine</h3>
+          <p>Every innovation begins with a bold question and a curious mind.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Design</h3>
+          <p>Ideas turn into sketches, systems, prototypes, and working models.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Build</h3>
+          <p>Students engineer real solutions through code, circuits, robotics, and design.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Compete</h3>
+          <p>Projects are tested under pressure through national-level competitions.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Impact</h3>
+          <p>The best ideas move beyond the festival and inspire tomorrow’s technology.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Rewards Section -->
+  <section id="workshops" class="workshops">
+
+    <div class="container">
+
+        <div class="section-header center">
+            <span class="section-tag">LEARN • BUILD • INNOVATE</span>
+
+            <h2 class="section-title">
+                Hands-on Workshops
+            </h2>
+
+            <p class="section-subtitle">
+                Gain practical experience from industry experts, researchers, and innovators through immersive workshops designed to transform ideas into real-world skills.
+            </p>
+        </div>
+
+        <div class="workshop-grid">
+
+            <div class="workshop-card">
+                <div class="workshop-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Build intelligent systems using Machine Learning, Deep Learning and Generative AI.</p>
+            </div>
+
+            <div class="workshop-card">
+                <div class="workshop-icon">🚀</div>
+                <h3>Robotics</h3>
+                <p>Design autonomous robots using embedded systems, sensors and automation.</p>
+            </div>
+
+            <div class="workshop-card">
+                <div class="workshop-icon">💻</div>
+                <h3>Web & App Development</h3>
+                <p>Create modern web applications with today's industry technologies.</p>
+            </div>
+
+            <div class="workshop-card">
+                <div class="workshop-icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>Deploy scalable applications using cloud platforms and DevOps practices.</p>
+            </div>
+
+            <div class="workshop-card">
+                <div class="workshop-icon">🔒</div>
+                <h3>Cyber Security</h3>
+                <p>Explore ethical hacking, penetration testing and digital security.</p>
+            </div>
+
+            <div class="workshop-card">
+                <div class="workshop-icon">🛰️</div>
+                <h3>Space Technology</h3>
+                <p>Discover satellites, rockets, astronomy and future space missions.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="impact" class="achievements">
+  <div class="container">
+    <h2 class="section-title">Techfest Impact</h2>
+
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-number">2500+</div>
+        <div class="achievement-label">Colleges</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-number">500K+</div>
+        <div class="achievement-label">Participants</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-number">50+</div>
+        <div class="achievement-label">Countries</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-number">100+</div>
+        <div class="achievement-label">Events</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Grand Finale -->
+<section class="journey-section finale">
+  <div class="container final-box">
+    <span class="section-tag">THE END OF THE JOURNEY</span>
+
+    <h2 class="section-title">
+      Tomorrow Begins With <span class="gradient-text">You.</span>
+    </h2>
+
+    <p class="section-text">
+      Every scroll through this experience represents the journey of an innovator — from curiosity to creativity, from imagination to engineering. Techfest IIT Bombay is where ideas evolve into technologies that shape the future.
+    </p>
+
+    <div class="future-buttons">
+      <a href="#hero" class="cta-button">Explore Again ↑</a>
+      <a href="https://techfest.org" target="_blank" class="secondary-button">
+        Visit Official Website
+      </a>
+    </div>
+  </div>
+</section>
+   
+    <!-- Experience Reflections -->
+
+<section class="testimonials">
+  <div class="container">
+    <span class="section-tag">REFLECTIONS</span>
+    <h2 class="section-title">What Techfest Feels Like</h2>
+
+    <div class="testimonial-carousel">
+      <div class="testimonial-card">
+        <p class="testimonial-text">
+          "A place where ideas do not stay on paper. They become prototypes, experiments, and real engineering."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fa-solid fa-robot"></i></div>
+          <div>
+            <div class="author-name">Builder’s Perspective</div>
+            <div class="author-college">Robotics & Hardware</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-text">
+          "The scale pushes you to think beyond classroom projects and solve problems like an innovator."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fa-solid fa-code"></i></div>
+          <div>
+            <div class="author-name">Developer’s Perspective</div>
+            <div class="author-college">Coding & AI</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-text">
+          "Every competition, workshop, and exhibit reminds you that the future is built by people willing to try."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fa-solid fa-lightbulb"></i></div>
+          <div>
+            <div class="author-name">Innovator’s Perspective</div>
+            <div class="author-college">Ideas & Impact</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What's the selection criteria?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We look for passion, leadership, communication skills, and commitment to community building. Your college affiliation and academic performance matter less than your enthusiasm and drive.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What if I'm not from a technical background?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely welcome! We need ambassadors from all backgrounds - business, design, management, communications, and more.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are there any fees?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. The program is completely free. You'll also get free passes to Techfest and exclusive merchandise.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="page-icon picon-1">⚙️</div>
+                    <div class="page-icon picon-2">🪐</div>
+            <h2 class="section-title">Ready to Lead?</h2>
+            <p class="section-subtitle">Join us and make history</p>
+            <div class="contact-content">
+
+
+                <form class="contact-form">
+                    
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone">
+                    <input type="text" placeholder="Your College">
+                    <textarea placeholder="Tell us about yourself" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Submit Application</button>
+                </form>
+
+                <div class="contact-info">
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value">ca@techfest.org</div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <div class="contact-label">Instagram</div>
+                            <div class="contact-value">@techfest_iitb</div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <div class="contact-label">Website</div>
+                            <div class="contact-value">techfest.org</div>
+                        </div>
+                    </div>
+                </div>
+
+          <img src="assets/boy.png" alt="Techfest ambassador illustration" class="about-boy">
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Techfest IIT Bombay</h4>
+                    <p>India's largest science and technology festival.</p>
+                </div>
+                <div class="footer-section">
+                    <div class="page-icon picon-1">💻</div>
+                    <div class="page-icon picon-2">🌐</div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#journey">Journey</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">🔗</a>
+                        <a href="#" class="social-icon">📱</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Techfest IIT Bombay. Crafted with passion.</p>
+            </div>
+        </div>
+    </footer>
+<script>
+document.querySelectorAll(".faq-question").forEach((button) => {
+  button.addEventListener("click", () => {
+    const faqItem = button.parentElement;
+
+    document.querySelectorAll(".faq-item").forEach((item) => {
+      if (item !== faqItem) item.classList.remove("active");
+    });
+
+    faqItem.classList.toggle("active");
+  });
+});
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
+
